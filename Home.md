@@ -45,3 +45,4 @@ The main power cord to the enclosure was hard to find given the specs I wanted, 
 ## The rest
 
 The rest of the parts were just electrical stuff like the enclosure, a gfi, a switch, lever locks, etc... all of which I purchased at Menards.
+
